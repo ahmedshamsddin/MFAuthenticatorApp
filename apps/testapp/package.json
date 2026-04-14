@@ -1,0 +1,14 @@
+{
+  "name": "mf-testapp",
+  "version": "1.0.0",
+  "description": "Minimal test app for verifying the MF Authenticator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "otplib": "^12.0.1",
+    "qrcode": "^1.5.4"
+  }
+}

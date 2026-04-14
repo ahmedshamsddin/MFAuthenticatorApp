@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs ls:*)",
+      "Bash(git -C /d/MFAuthenticatorApp log --oneline -10)",
+      "Bash(sed 's/:$//')",
+      "Bash(sed 's/^  //')",
+      "WebFetch(domain:pub.dev)",
+      "Bash(flutter pub:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(npm --version)",
+      "Bash(npm install:*)",
+      "Bash(node server.js)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(pkill -f \"node server.js\")",
+      "Bash(taskkill //F //IM node.exe)"
+    ]
+  }
+}

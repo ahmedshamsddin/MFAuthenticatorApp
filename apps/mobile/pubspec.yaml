@@ -1,0 +1,41 @@
+name: mobile
+description: "MF Authenticator — secure TOTP codes, always with you."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Routing
+  go_router: ^17.2.1
+
+  # State management
+  flutter_riverpod: ^3.3.1
+  riverpod_annotation: ^4.0.2
+
+  # TOTP crypto
+  pointycastle: ^4.0.0
+  base32: ^2.2.0
+
+  # Secure storage (Sprint 2 – installed now so structure is ready)
+  flutter_secure_storage: ^10.0.0
+
+  # QR code scanning
+  mobile_scanner: ^7.2.0
+
+  # UI utilities
+  gap: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.13.1
+  riverpod_generator: ^4.0.3
+
+flutter:
+  uses-material-design: true
